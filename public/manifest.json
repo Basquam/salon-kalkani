@@ -1,0 +1,14 @@
+{
+  "name": "Salon Kalkanı",
+  "short_name": "Kalkan",
+  "description": "Güzellik salonları için no-show, kapora ve WhatsApp randevu koruma paneli.",
+  "lang": "tr-TR",
+  "start_url": "/bugun",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fdf6f8",
+  "theme_color": "#b05a72",
+  "categories": ["business", "productivity"],
+  "icons": []
+}
